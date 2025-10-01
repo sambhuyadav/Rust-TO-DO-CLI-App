@@ -1,0 +1,18 @@
+# Rust build files
+/target/
+
+# Backup and dump files
+*.rs.bk
+
+# By default, Cargo.lock should be versioned for binaries
+# If you're writing a library, you can uncomment the next line:
+# Cargo.lock
+
+# IDE / Editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS junk
+.DS_Store
